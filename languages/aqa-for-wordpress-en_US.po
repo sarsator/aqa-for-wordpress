@@ -1,0 +1,441 @@
+# English translation for AQA for WordPress
+# Copyright (C) 2026 AI Labs Solutions
+# This file is distributed under the same license as the AQA for WordPress plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: AQA for WordPress 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/sarsator/aqa-specification/issues\n"
+"POT-Creation-Date: 2026-04-01 00:00+0000\n"
+"PO-Revision-Date: 2026-04-01 00:00+0000\n"
+"Last-Translator: AI Labs Solutions <contact@ailabsaudit.com>\n"
+"Language-Team: English <contact@ailabsaudit.com>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "FAQ AQA"
+msgstr "AQA FAQ"
+
+msgid "AQA FAQ"
+msgstr "AQA FAQ"
+
+msgid "Ajouter"
+msgstr "Add New"
+
+msgid "Ajouter une FAQ AQA"
+msgstr "Add AQA FAQ"
+
+msgid "Modifier la FAQ AQA"
+msgstr "Edit AQA FAQ"
+
+msgid "Nouvelle FAQ AQA"
+msgstr "New AQA FAQ"
+
+msgid "Voir la FAQ AQA"
+msgstr "View AQA FAQ"
+
+msgid "Rechercher des FAQ AQA"
+msgstr "Search AQA FAQs"
+
+msgid "Aucune FAQ AQA trouvée"
+msgstr "No AQA FAQ found"
+
+msgid "Aucune FAQ AQA dans la corbeille"
+msgstr "No AQA FAQ in Trash"
+
+msgid "Toutes les FAQ"
+msgstr "All FAQs"
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Conformité AQA"
+msgstr "AQA Conformance"
+
+msgid "Score"
+msgstr "Score"
+
+msgid "Questions & Réponses AQA"
+msgstr "AQA Questions & Answers"
+
+msgid "Paramètres AQA"
+msgstr "AQA Settings"
+
+msgid "Classification sectorielle"
+msgstr "Sector Classification"
+
+msgid "Sources de veille"
+msgstr "Monitoring Sources"
+
+msgid "Auteur global AQA"
+msgstr "AQA Global Author"
+
+msgid "Validation AQA"
+msgstr "AQA Validation"
+
+msgid "Ajouter une question"
+msgstr "Add a question"
+
+msgid "Question"
+msgstr "Question"
+
+msgid "Réponse"
+msgstr "Answer"
+
+msgid "Date de création"
+msgstr "Created date"
+
+msgid "Date de modification"
+msgstr "Modified date"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Changement substantiel (version majeure)"
+msgstr "Substantial change (major version)"
+
+msgid "Citations"
+msgstr "Citations"
+
+msgid "Nom de la source"
+msgstr "Source name"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Date de publication"
+msgstr "Publication date"
+
+msgid "Extrait verbatim (abstract)"
+msgstr "Verbatim excerpt (abstract)"
+
+msgid "Ajouter une citation"
+msgstr "Add a citation"
+
+msgid "Historique des modifications"
+msgstr "Change history"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "URL source"
+msgstr "Source URL"
+
+msgid "Note de version"
+msgstr "Version note"
+
+msgid "Ajouter une entrée"
+msgstr "Add an entry"
+
+msgid "Auteur de la question (niveau Full)"
+msgstr "Question author (Full level)"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Nom"
+msgstr "Name"
+
+msgid "Titre / Poste"
+msgstr "Title / Position"
+
+msgid "Affiliation"
+msgstr "Affiliation"
+
+msgid "URL profil (sameAs)"
+msgstr "Profile URL (sameAs)"
+
+msgid "Personne"
+msgstr "Person"
+
+msgid "Organisation"
+msgstr "Organization"
+
+msgid "Fréquence de mise à jour"
+msgstr "Update frequency"
+
+msgid "Hebdomadaire"
+msgstr "Weekly"
+
+msgid "Mensuelle"
+msgstr "Monthly"
+
+msgid "Trimestrielle"
+msgstr "Quarterly"
+
+msgid "Annuelle"
+msgstr "Yearly"
+
+msgid "Niveau de conformité"
+msgstr "Conformance level"
+
+msgid "Calculé automatiquement à la sauvegarde"
+msgstr "Calculated automatically on save"
+
+msgid "Code NACE"
+msgstr "NACE Code"
+
+msgid "Code NAF"
+msgstr "NAF Code"
+
+msgid "Code SIC"
+msgstr "SIC Code"
+
+msgid "Libellé du secteur"
+msgstr "Sector label"
+
+msgid "Ajouter une source de veille"
+msgstr "Add a monitoring source"
+
+msgid "Officielle"
+msgstr "Official"
+
+msgid "Légale"
+msgstr "Legal"
+
+msgid "Professionnelle"
+msgstr "Professional"
+
+msgid "Académique"
+msgstr "Academic"
+
+msgid "Média"
+msgstr "Media"
+
+msgid "La validation sera effectuée à la sauvegarde."
+msgstr "Validation will be performed on save."
+
+msgid "Valider maintenant"
+msgstr "Validate now"
+
+msgid "Réglages AQA"
+msgstr "AQA Settings"
+
+msgid "Réglages"
+msgstr "Settings"
+
+msgid "Général"
+msgstr "General"
+
+msgid "Secteur"
+msgstr "Sector"
+
+msgid "Avancé"
+msgstr "Advanced"
+
+msgid "Organisation par défaut"
+msgstr "Default organization"
+
+msgid "Auteur par défaut"
+msgstr "Default author"
+
+msgid "Fréquence de MAJ par défaut"
+msgstr "Default update frequency"
+
+msgid "Rendu HTML métadonnées"
+msgstr "HTML metadata rendering"
+
+msgid "Afficher les métadonnées AQA en HTML visible sous chaque réponse"
+msgstr "Display AQA metadata as visible HTML under each answer"
+
+msgid "JSON-LD automatique"
+msgstr "Automatic JSON-LD"
+
+msgid "Injecter automatiquement le JSON-LD AQA dans le <head>"
+msgstr "Automatically inject AQA JSON-LD in the <head>"
+
+msgid "Badge AQA"
+msgstr "AQA Badge"
+
+msgid "Afficher le badge de conformité AQA"
+msgstr "Display AQA conformance badge"
+
+msgid "Position du badge"
+msgstr "Badge position"
+
+msgid "Avant la FAQ"
+msgstr "Before the FAQ"
+
+msgid "Après la FAQ"
+msgstr "After the FAQ"
+
+msgid "Flottant"
+msgstr "Floating"
+
+msgid "Lien du badge"
+msgstr "Badge link"
+
+msgid "URL du contexte JSON-LD"
+msgstr "JSON-LD context URL"
+
+msgid "Compatibilité SEO"
+msgstr "SEO Compatibility"
+
+msgid "Désactiver le schema FAQPage de Yoast sur les pages AQA FAQ"
+msgstr "Disable Yoast FAQPage schema on AQA FAQ pages"
+
+msgid "Désactiver le schema FAQPage de Rank Math sur les pages AQA FAQ"
+msgstr "Disable Rank Math FAQPage schema on AQA FAQ pages"
+
+msgid "Désactiver le schema FAQPage de AIOSEO sur les pages AQA FAQ"
+msgstr "Disable AIOSEO FAQPage schema on AQA FAQ pages"
+
+msgid "Cache JSON-LD"
+msgstr "JSON-LD Cache"
+
+msgid "Purger le cache JSON-LD"
+msgstr "Purge JSON-LD cache"
+
+msgid "Export global"
+msgstr "Global Export"
+
+msgid "Exporter tous les blocs AQA en JSON-LD"
+msgstr "Export all AQA blocks as JSON-LD"
+
+msgid "Dernière mise à jour : %s"
+msgstr "Last updated: %s"
+
+msgid "Version %s"
+msgstr "Version %s"
+
+msgid "Source : %s"
+msgstr "Source: %s"
+
+msgid "Auteur : %s"
+msgstr "Author: %s"
+
+msgid "Mise à jour de la réponse"
+msgstr "Answer updated"
+
+msgid "Niveau : %s"
+msgstr "Level: %s"
+
+msgid "Supprimer"
+msgstr "Delete"
+
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Importer un fichier JSON-LD"
+msgstr "Import a JSON-LD file"
+
+msgid "Importer"
+msgstr "Import"
+
+msgid "Importer depuis une URL"
+msgstr "Import from URL"
+
+msgid "Le plugin récupérera et parsera le JSON-LD de la page."
+msgstr "The plugin will fetch and parse the page's JSON-LD."
+
+msgid "Migration depuis FAQPage"
+msgstr "Migrate from FAQPage"
+
+msgid "Convertir en AQA"
+msgstr "Convert to AQA"
+
+msgid "Exporter"
+msgstr "Export"
+
+msgid "Exporter tous les blocs AQA (.zip)"
+msgstr "Export all AQA blocks (.zip)"
+
+msgid "Export individuel"
+msgstr "Individual export"
+
+msgid "Permission refusée."
+msgstr "Permission denied."
+
+msgid "Aucune question définie."
+msgstr "No questions defined."
+
+msgid "Sélectionnez une FAQ AQA."
+msgstr "Select an AQA FAQ."
+
+msgid "%d question"
+msgid_plural "%d questions"
+msgstr[0] "%d question"
+msgstr[1] "%d questions"
+
+msgid "Aucune FAQ AQA publiée."
+msgstr "No AQA FAQ published."
+
+msgid "Êtes-vous sûr de vouloir supprimer cet élément ?"
+msgstr "Are you sure you want to delete this item?"
+
+msgid "Validation en cours…"
+msgstr "Validating…"
+
+msgid "Catégories FAQ"
+msgstr "FAQ Categories"
+
+msgid "Catégorie FAQ"
+msgstr "FAQ Category"
+
+msgid "Catégories"
+msgstr "Categories"
+
+msgid "Basic : Le titre (headline) est manquant."
+msgstr "Basic: Title (headline) is missing."
+
+msgid "Basic : Question %d — dates manquantes (dateCreated/dateModified)."
+msgstr "Basic: Question %d — missing dates (dateCreated/dateModified)."
+
+msgid "Basic : Question %d — aucune citation."
+msgstr "Basic: Question %d — no citation."
+
+msgid "Standard : Question %d — aucune entrée changelog."
+msgstr "Standard: Question %d — no changelog entry."
+
+msgid "Standard : Question %d — version manquante."
+msgstr "Standard: Question %d — missing version."
+
+msgid "Standard : Fréquence de mise à jour non définie."
+msgstr "Standard: Update frequency not set."
+
+msgid "Standard : Aucune classification sectorielle (NACE/NAF/SIC)."
+msgstr "Standard: No sector classification (NACE/NAF/SIC)."
+
+msgid "Full : Moins de 2 sources de veille (monitoringSources)."
+msgstr "Full: Less than 2 monitoring sources."
+
+msgid "Full : Question %d — auteur manquant."
+msgstr "Full: Question %d — author missing."
+
+msgid "Full : Question %d — credentials de l'auteur manquants (titre/poste)."
+msgstr "Full: Question %d — author credentials missing (title/position)."
+
+msgid "Full : Question %d — changeSourceUrl manquant sur une entrée changelog."
+msgstr "Full: Question %d — changeSourceUrl missing on a changelog entry."
+
+msgid "Secteur d'activité"
+msgstr "Business sector"
+
+msgid "Entreprise"
+msgstr "Corporation"
+
+msgid "Organisation gouvernementale"
+msgstr "Government Organization"
+
+msgid "Organisation éducative"
+msgstr "Educational Organization"
+
+msgid "Collez votre ancien markup FAQPage (JSON-LD) et le plugin le convertira en AQA."
+msgstr "Paste your old FAQPage markup (JSON-LD) and the plugin will convert it to AQA."
+
+msgid "Sources de veille par défaut"
+msgstr "Default monitoring sources"
+
+msgid "Ces sources seront injectées dans tous les blocs AQA sauf override au niveau du post."
+msgstr "These sources will be injected into all AQA blocks unless overridden at the post level."
+
+msgid "FAQ migrée"
+msgstr "Migrated FAQ"
+
+msgid "FAQ importée"
+msgstr "Imported FAQ"

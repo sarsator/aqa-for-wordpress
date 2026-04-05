@@ -1,0 +1,384 @@
+# Copyright (C) 2026 AI Labs Solutions
+# This file is distributed under the same license as the AQA for WordPress plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: AQA for WordPress 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/sarsator/aqa-specification/issues\n"
+"POT-Creation-Date: 2026-04-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+msgid "FAQ AQA"
+msgstr ""
+
+msgid "AQA FAQ"
+msgstr ""
+
+msgid "Ajouter"
+msgstr ""
+
+msgid "Ajouter une FAQ AQA"
+msgstr ""
+
+msgid "Modifier la FAQ AQA"
+msgstr ""
+
+msgid "Nouvelle FAQ AQA"
+msgstr ""
+
+msgid "Voir la FAQ AQA"
+msgstr ""
+
+msgid "Rechercher des FAQ AQA"
+msgstr ""
+
+msgid "Aucune FAQ AQA trouvée"
+msgstr ""
+
+msgid "Aucune FAQ AQA dans la corbeille"
+msgstr ""
+
+msgid "Toutes les FAQ"
+msgstr ""
+
+msgid "Questions"
+msgstr ""
+
+msgid "Conformité AQA"
+msgstr ""
+
+msgid "Score"
+msgstr ""
+
+msgid "Questions & Réponses AQA"
+msgstr ""
+
+msgid "Paramètres AQA"
+msgstr ""
+
+msgid "Classification sectorielle"
+msgstr ""
+
+msgid "Sources de veille"
+msgstr ""
+
+msgid "Auteur global AQA"
+msgstr ""
+
+msgid "Validation AQA"
+msgstr ""
+
+msgid "Ajouter une question"
+msgstr ""
+
+msgid "Question"
+msgstr ""
+
+msgid "Réponse"
+msgstr ""
+
+msgid "Date de création"
+msgstr ""
+
+msgid "Date de modification"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Changement substantiel (version majeure)"
+msgstr ""
+
+msgid "Citations"
+msgstr ""
+
+msgid "Nom de la source"
+msgstr ""
+
+msgid "URL"
+msgstr ""
+
+msgid "Date de publication"
+msgstr ""
+
+msgid "Extrait verbatim (abstract)"
+msgstr ""
+
+msgid "Ajouter une citation"
+msgstr ""
+
+msgid "Historique des modifications"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "URL source"
+msgstr ""
+
+msgid "Note de version"
+msgstr ""
+
+msgid "Ajouter une entrée"
+msgstr ""
+
+msgid "Auteur de la question (niveau Full)"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Nom"
+msgstr ""
+
+msgid "Titre / Poste"
+msgstr ""
+
+msgid "Affiliation"
+msgstr ""
+
+msgid "URL profil (sameAs)"
+msgstr ""
+
+msgid "Personne"
+msgstr ""
+
+msgid "Organisation"
+msgstr ""
+
+msgid "Fréquence de mise à jour"
+msgstr ""
+
+msgid "Hebdomadaire"
+msgstr ""
+
+msgid "Mensuelle"
+msgstr ""
+
+msgid "Trimestrielle"
+msgstr ""
+
+msgid "Annuelle"
+msgstr ""
+
+msgid "Niveau de conformité"
+msgstr ""
+
+msgid "Calculé automatiquement à la sauvegarde"
+msgstr ""
+
+msgid "Code NACE"
+msgstr ""
+
+msgid "Code NAF"
+msgstr ""
+
+msgid "Code SIC"
+msgstr ""
+
+msgid "Libellé du secteur"
+msgstr ""
+
+msgid "Ajouter une source de veille"
+msgstr ""
+
+msgid "Officielle"
+msgstr ""
+
+msgid "Légale"
+msgstr ""
+
+msgid "Professionnelle"
+msgstr ""
+
+msgid "Académique"
+msgstr ""
+
+msgid "Média"
+msgstr ""
+
+msgid "La validation sera effectuée à la sauvegarde."
+msgstr ""
+
+msgid "Valider maintenant"
+msgstr ""
+
+msgid "Réglages AQA"
+msgstr ""
+
+msgid "Réglages"
+msgstr ""
+
+msgid "Général"
+msgstr ""
+
+msgid "Secteur"
+msgstr ""
+
+msgid "Avancé"
+msgstr ""
+
+msgid "Organisation par défaut"
+msgstr ""
+
+msgid "Auteur par défaut"
+msgstr ""
+
+msgid "Fréquence de MAJ par défaut"
+msgstr ""
+
+msgid "Rendu HTML métadonnées"
+msgstr ""
+
+msgid "Afficher les métadonnées AQA en HTML visible sous chaque réponse"
+msgstr ""
+
+msgid "JSON-LD automatique"
+msgstr ""
+
+msgid "Injecter automatiquement le JSON-LD AQA dans le <head>"
+msgstr ""
+
+msgid "Badge AQA"
+msgstr ""
+
+msgid "Afficher le badge de conformité AQA"
+msgstr ""
+
+msgid "Position du badge"
+msgstr ""
+
+msgid "Avant la FAQ"
+msgstr ""
+
+msgid "Après la FAQ"
+msgstr ""
+
+msgid "Flottant"
+msgstr ""
+
+msgid "Lien du badge"
+msgstr ""
+
+msgid "URL du contexte JSON-LD"
+msgstr ""
+
+msgid "Compatibilité SEO"
+msgstr ""
+
+msgid "Yoast SEO"
+msgstr ""
+
+msgid "Désactiver le schema FAQPage de Yoast sur les pages AQA FAQ"
+msgstr ""
+
+msgid "Rank Math"
+msgstr ""
+
+msgid "Désactiver le schema FAQPage de Rank Math sur les pages AQA FAQ"
+msgstr ""
+
+msgid "All in One SEO"
+msgstr ""
+
+msgid "Désactiver le schema FAQPage de AIOSEO sur les pages AQA FAQ"
+msgstr ""
+
+msgid "Cache JSON-LD"
+msgstr ""
+
+msgid "Purger le cache JSON-LD"
+msgstr ""
+
+msgid "Export global"
+msgstr ""
+
+msgid "Exporter tous les blocs AQA en JSON-LD"
+msgstr ""
+
+msgid "Dernière mise à jour : %s"
+msgstr ""
+
+msgid "Version %s"
+msgstr ""
+
+msgid "Source : %s"
+msgstr ""
+
+msgid "Auteur : %s"
+msgstr ""
+
+msgid "Mise à jour de la réponse"
+msgstr ""
+
+msgid "Niveau : %s"
+msgstr ""
+
+msgid "Supprimer"
+msgstr ""
+
+msgid "Import / Export"
+msgstr ""
+
+msgid "Importer un fichier JSON-LD"
+msgstr ""
+
+msgid "Importer"
+msgstr ""
+
+msgid "Importer depuis une URL"
+msgstr ""
+
+msgid "Migration depuis FAQPage"
+msgstr ""
+
+msgid "Convertir en AQA"
+msgstr ""
+
+msgid "Exporter"
+msgstr ""
+
+msgid "Exporter tous les blocs AQA (.zip)"
+msgstr ""
+
+msgid "Export individuel"
+msgstr ""
+
+msgid "Permission refusée."
+msgstr ""
+
+msgid "Aucune question définie."
+msgstr ""
+
+msgid "Sélectionnez une FAQ AQA."
+msgstr ""
+
+msgid "%d question"
+msgid_plural "%d questions"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Aucune FAQ AQA publiée."
+msgstr ""
+
+msgid "Êtes-vous sûr de vouloir supprimer cet élément ?"
+msgstr ""
+
+msgid "Validation en cours…"
+msgstr ""
+
+msgid "Catégories FAQ"
+msgstr ""
+
+msgid "Catégorie FAQ"
+msgstr ""
+
+msgid "Catégories"
+msgstr ""

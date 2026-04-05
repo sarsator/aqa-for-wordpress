@@ -1,0 +1,441 @@
+# French translation for AQA for WordPress
+# Copyright (C) 2026 AI Labs Solutions
+# This file is distributed under the same license as the AQA for WordPress plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: AQA for WordPress 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/sarsator/aqa-specification/issues\n"
+"POT-Creation-Date: 2026-04-01 00:00+0000\n"
+"PO-Revision-Date: 2026-04-01 00:00+0000\n"
+"Last-Translator: AI Labs Solutions <contact@ailabsaudit.com>\n"
+"Language-Team: French <contact@ailabsaudit.com>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "FAQ AQA"
+msgstr "FAQ AQA"
+
+msgid "AQA FAQ"
+msgstr "AQA FAQ"
+
+msgid "Ajouter"
+msgstr "Ajouter"
+
+msgid "Ajouter une FAQ AQA"
+msgstr "Ajouter une FAQ AQA"
+
+msgid "Modifier la FAQ AQA"
+msgstr "Modifier la FAQ AQA"
+
+msgid "Nouvelle FAQ AQA"
+msgstr "Nouvelle FAQ AQA"
+
+msgid "Voir la FAQ AQA"
+msgstr "Voir la FAQ AQA"
+
+msgid "Rechercher des FAQ AQA"
+msgstr "Rechercher des FAQ AQA"
+
+msgid "Aucune FAQ AQA trouvée"
+msgstr "Aucune FAQ AQA trouvée"
+
+msgid "Aucune FAQ AQA dans la corbeille"
+msgstr "Aucune FAQ AQA dans la corbeille"
+
+msgid "Toutes les FAQ"
+msgstr "Toutes les FAQ"
+
+msgid "Questions"
+msgstr "Questions"
+
+msgid "Conformité AQA"
+msgstr "Conformité AQA"
+
+msgid "Score"
+msgstr "Score"
+
+msgid "Questions & Réponses AQA"
+msgstr "Questions & Réponses AQA"
+
+msgid "Paramètres AQA"
+msgstr "Paramètres AQA"
+
+msgid "Classification sectorielle"
+msgstr "Classification sectorielle"
+
+msgid "Sources de veille"
+msgstr "Sources de veille"
+
+msgid "Auteur global AQA"
+msgstr "Auteur global AQA"
+
+msgid "Validation AQA"
+msgstr "Validation AQA"
+
+msgid "Ajouter une question"
+msgstr "Ajouter une question"
+
+msgid "Question"
+msgstr "Question"
+
+msgid "Réponse"
+msgstr "Réponse"
+
+msgid "Date de création"
+msgstr "Date de création"
+
+msgid "Date de modification"
+msgstr "Date de modification"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Changement substantiel (version majeure)"
+msgstr "Changement substantiel (version majeure)"
+
+msgid "Citations"
+msgstr "Citations"
+
+msgid "Nom de la source"
+msgstr "Nom de la source"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Date de publication"
+msgstr "Date de publication"
+
+msgid "Extrait verbatim (abstract)"
+msgstr "Extrait verbatim (abstract)"
+
+msgid "Ajouter une citation"
+msgstr "Ajouter une citation"
+
+msgid "Historique des modifications"
+msgstr "Historique des modifications"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "URL source"
+msgstr "URL source"
+
+msgid "Note de version"
+msgstr "Note de version"
+
+msgid "Ajouter une entrée"
+msgstr "Ajouter une entrée"
+
+msgid "Auteur de la question (niveau Full)"
+msgstr "Auteur de la question (niveau Full)"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Nom"
+msgstr "Nom"
+
+msgid "Titre / Poste"
+msgstr "Titre / Poste"
+
+msgid "Affiliation"
+msgstr "Affiliation"
+
+msgid "URL profil (sameAs)"
+msgstr "URL profil (sameAs)"
+
+msgid "Personne"
+msgstr "Personne"
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Fréquence de mise à jour"
+msgstr "Fréquence de mise à jour"
+
+msgid "Hebdomadaire"
+msgstr "Hebdomadaire"
+
+msgid "Mensuelle"
+msgstr "Mensuelle"
+
+msgid "Trimestrielle"
+msgstr "Trimestrielle"
+
+msgid "Annuelle"
+msgstr "Annuelle"
+
+msgid "Niveau de conformité"
+msgstr "Niveau de conformité"
+
+msgid "Calculé automatiquement à la sauvegarde"
+msgstr "Calculé automatiquement à la sauvegarde"
+
+msgid "Code NACE"
+msgstr "Code NACE"
+
+msgid "Code NAF"
+msgstr "Code NAF"
+
+msgid "Code SIC"
+msgstr "Code SIC"
+
+msgid "Libellé du secteur"
+msgstr "Libellé du secteur"
+
+msgid "Ajouter une source de veille"
+msgstr "Ajouter une source de veille"
+
+msgid "Officielle"
+msgstr "Officielle"
+
+msgid "Légale"
+msgstr "Légale"
+
+msgid "Professionnelle"
+msgstr "Professionnelle"
+
+msgid "Académique"
+msgstr "Académique"
+
+msgid "Média"
+msgstr "Média"
+
+msgid "La validation sera effectuée à la sauvegarde."
+msgstr "La validation sera effectuée à la sauvegarde."
+
+msgid "Valider maintenant"
+msgstr "Valider maintenant"
+
+msgid "Réglages AQA"
+msgstr "Réglages AQA"
+
+msgid "Réglages"
+msgstr "Réglages"
+
+msgid "Général"
+msgstr "Général"
+
+msgid "Secteur"
+msgstr "Secteur"
+
+msgid "Avancé"
+msgstr "Avancé"
+
+msgid "Organisation par défaut"
+msgstr "Organisation par défaut"
+
+msgid "Auteur par défaut"
+msgstr "Auteur par défaut"
+
+msgid "Fréquence de MAJ par défaut"
+msgstr "Fréquence de MAJ par défaut"
+
+msgid "Rendu HTML métadonnées"
+msgstr "Rendu HTML métadonnées"
+
+msgid "Afficher les métadonnées AQA en HTML visible sous chaque réponse"
+msgstr "Afficher les métadonnées AQA en HTML visible sous chaque réponse"
+
+msgid "JSON-LD automatique"
+msgstr "JSON-LD automatique"
+
+msgid "Injecter automatiquement le JSON-LD AQA dans le <head>"
+msgstr "Injecter automatiquement le JSON-LD AQA dans le <head>"
+
+msgid "Badge AQA"
+msgstr "Badge AQA"
+
+msgid "Afficher le badge de conformité AQA"
+msgstr "Afficher le badge de conformité AQA"
+
+msgid "Position du badge"
+msgstr "Position du badge"
+
+msgid "Avant la FAQ"
+msgstr "Avant la FAQ"
+
+msgid "Après la FAQ"
+msgstr "Après la FAQ"
+
+msgid "Flottant"
+msgstr "Flottant"
+
+msgid "Lien du badge"
+msgstr "Lien du badge"
+
+msgid "URL du contexte JSON-LD"
+msgstr "URL du contexte JSON-LD"
+
+msgid "Compatibilité SEO"
+msgstr "Compatibilité SEO"
+
+msgid "Désactiver le schema FAQPage de Yoast sur les pages AQA FAQ"
+msgstr "Désactiver le schema FAQPage de Yoast sur les pages AQA FAQ"
+
+msgid "Désactiver le schema FAQPage de Rank Math sur les pages AQA FAQ"
+msgstr "Désactiver le schema FAQPage de Rank Math sur les pages AQA FAQ"
+
+msgid "Désactiver le schema FAQPage de AIOSEO sur les pages AQA FAQ"
+msgstr "Désactiver le schema FAQPage de AIOSEO sur les pages AQA FAQ"
+
+msgid "Cache JSON-LD"
+msgstr "Cache JSON-LD"
+
+msgid "Purger le cache JSON-LD"
+msgstr "Purger le cache JSON-LD"
+
+msgid "Export global"
+msgstr "Export global"
+
+msgid "Exporter tous les blocs AQA en JSON-LD"
+msgstr "Exporter tous les blocs AQA en JSON-LD"
+
+msgid "Dernière mise à jour : %s"
+msgstr "Dernière mise à jour : %s"
+
+msgid "Version %s"
+msgstr "Version %s"
+
+msgid "Source : %s"
+msgstr "Source : %s"
+
+msgid "Auteur : %s"
+msgstr "Auteur : %s"
+
+msgid "Mise à jour de la réponse"
+msgstr "Mise à jour de la réponse"
+
+msgid "Niveau : %s"
+msgstr "Niveau : %s"
+
+msgid "Supprimer"
+msgstr "Supprimer"
+
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Importer un fichier JSON-LD"
+msgstr "Importer un fichier JSON-LD"
+
+msgid "Importer"
+msgstr "Importer"
+
+msgid "Importer depuis une URL"
+msgstr "Importer depuis une URL"
+
+msgid "Le plugin récupérera et parsera le JSON-LD de la page."
+msgstr "Le plugin récupérera et parsera le JSON-LD de la page."
+
+msgid "Migration depuis FAQPage"
+msgstr "Migration depuis FAQPage"
+
+msgid "Convertir en AQA"
+msgstr "Convertir en AQA"
+
+msgid "Exporter"
+msgstr "Exporter"
+
+msgid "Exporter tous les blocs AQA (.zip)"
+msgstr "Exporter tous les blocs AQA (.zip)"
+
+msgid "Export individuel"
+msgstr "Export individuel"
+
+msgid "Permission refusée."
+msgstr "Permission refusée."
+
+msgid "Aucune question définie."
+msgstr "Aucune question définie."
+
+msgid "Sélectionnez une FAQ AQA."
+msgstr "Sélectionnez une FAQ AQA."
+
+msgid "%d question"
+msgid_plural "%d questions"
+msgstr[0] "%d question"
+msgstr[1] "%d questions"
+
+msgid "Aucune FAQ AQA publiée."
+msgstr "Aucune FAQ AQA publiée."
+
+msgid "Êtes-vous sûr de vouloir supprimer cet élément ?"
+msgstr "Êtes-vous sûr de vouloir supprimer cet élément ?"
+
+msgid "Validation en cours…"
+msgstr "Validation en cours…"
+
+msgid "Catégories FAQ"
+msgstr "Catégories FAQ"
+
+msgid "Catégorie FAQ"
+msgstr "Catégorie FAQ"
+
+msgid "Catégories"
+msgstr "Catégories"
+
+msgid "Basic : Le titre (headline) est manquant."
+msgstr "Basic : Le titre (headline) est manquant."
+
+msgid "Basic : Question %d — dates manquantes (dateCreated/dateModified)."
+msgstr "Basic : Question %d — dates manquantes (dateCreated/dateModified)."
+
+msgid "Basic : Question %d — aucune citation."
+msgstr "Basic : Question %d — aucune citation."
+
+msgid "Standard : Question %d — aucune entrée changelog."
+msgstr "Standard : Question %d — aucune entrée changelog."
+
+msgid "Standard : Question %d — version manquante."
+msgstr "Standard : Question %d — version manquante."
+
+msgid "Standard : Fréquence de mise à jour non définie."
+msgstr "Standard : Fréquence de mise à jour non définie."
+
+msgid "Standard : Aucune classification sectorielle (NACE/NAF/SIC)."
+msgstr "Standard : Aucune classification sectorielle (NACE/NAF/SIC)."
+
+msgid "Full : Moins de 2 sources de veille (monitoringSources)."
+msgstr "Full : Moins de 2 sources de veille (monitoringSources)."
+
+msgid "Full : Question %d — auteur manquant."
+msgstr "Full : Question %d — auteur manquant."
+
+msgid "Full : Question %d — credentials de l'auteur manquants (titre/poste)."
+msgstr "Full : Question %d — credentials de l'auteur manquants (titre/poste)."
+
+msgid "Full : Question %d — changeSourceUrl manquant sur une entrée changelog."
+msgstr "Full : Question %d — changeSourceUrl manquant sur une entrée changelog."
+
+msgid "Secteur d'activité"
+msgstr "Secteur d'activité"
+
+msgid "Entreprise"
+msgstr "Entreprise"
+
+msgid "Organisation gouvernementale"
+msgstr "Organisation gouvernementale"
+
+msgid "Organisation éducative"
+msgstr "Organisation éducative"
+
+msgid "Collez votre ancien markup FAQPage (JSON-LD) et le plugin le convertira en AQA."
+msgstr "Collez votre ancien markup FAQPage (JSON-LD) et le plugin le convertira en AQA."
+
+msgid "Sources de veille par défaut"
+msgstr "Sources de veille par défaut"
+
+msgid "Ces sources seront injectées dans tous les blocs AQA sauf override au niveau du post."
+msgstr "Ces sources seront injectées dans tous les blocs AQA sauf override au niveau du post."
+
+msgid "FAQ migrée"
+msgstr "FAQ migrée"
+
+msgid "FAQ importée"
+msgstr "FAQ importée"

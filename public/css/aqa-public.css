@@ -1,0 +1,169 @@
+/* AQA for WordPress — Public Styles */
+
+.aqa-faq-block {
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.aqa-faq-title {
+	color: #2D3748;
+	margin-bottom: 24px;
+	font-size: 1.75em;
+}
+
+.aqa-question-item {
+	margin-bottom: 24px;
+	padding-bottom: 24px;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.aqa-question-item:last-child {
+	border-bottom: none;
+}
+
+.aqa-question-text {
+	color: #2D3748;
+	font-size: 1.15em;
+	margin: 0 0 12px;
+	font-weight: 600;
+}
+
+.aqa-answer {
+	line-height: 1.7;
+	color: #4A5568;
+}
+
+.aqa-answer-text {
+	margin-bottom: 12px;
+}
+
+.aqa-answer-text p:last-child {
+	margin-bottom: 0;
+}
+
+/* HTML data-to-text redundancy footer */
+.aqa-meta {
+	margin-top: 12px;
+	padding-top: 8px;
+	border-top: 1px solid #edf2f7;
+}
+
+.aqa-meta small {
+	color: #718096;
+	font-size: 0.85em;
+	line-height: 1.5;
+}
+
+.aqa-meta a {
+	color: #3182CE;
+	text-decoration: none;
+}
+
+.aqa-meta a:hover {
+	text-decoration: underline;
+}
+
+/* Citation abstracts */
+.aqa-citations {
+	margin-top: 16px;
+}
+
+.aqa-citation-abstract {
+	margin: 8px 0;
+	padding: 12px 16px;
+	background: #f7fafc;
+	border-left: 3px solid #3182CE;
+	border-radius: 0 4px 4px 0;
+	font-style: italic;
+	color: #4A5568;
+}
+
+.aqa-citation-abstract p {
+	margin: 0 0 6px;
+}
+
+.aqa-citation-abstract cite {
+	font-style: normal;
+	font-size: 0.85em;
+	color: #718096;
+}
+
+.aqa-citation-abstract cite a {
+	color: #3182CE;
+}
+
+/* Badge */
+.aqa-badge {
+	margin: 16px 0;
+	text-align: center;
+}
+
+.aqa-badge a {
+	display: inline-block;
+	text-decoration: none;
+}
+
+.aqa-badge svg {
+	vertical-align: middle;
+}
+
+.aqa-badge-floating {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	z-index: 9999;
+	opacity: 0.9;
+	transition: opacity 0.2s;
+}
+
+.aqa-badge-floating:hover {
+	opacity: 1;
+}
+
+/* Archive layout */
+.aqa-archive-list {
+	list-style: none;
+	padding: 0;
+}
+
+.aqa-archive-item {
+	padding: 16px 0;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.aqa-archive-item h2 {
+	font-size: 1.3em;
+	margin: 0 0 8px;
+}
+
+.aqa-archive-item h2 a {
+	color: #2D3748;
+	text-decoration: none;
+}
+
+.aqa-archive-item h2 a:hover {
+	color: #3182CE;
+}
+
+.aqa-archive-meta {
+	color: #718096;
+	font-size: 0.9em;
+}
+
+/* Accessibility */
+.aqa-question-item:focus-within {
+	outline: 2px solid #3182CE;
+	outline-offset: 4px;
+	border-radius: 2px;
+}
+
+@media (max-width: 600px) {
+	.aqa-faq-block {
+		padding: 0 16px;
+	}
+
+	.aqa-badge-floating {
+		bottom: 10px;
+		right: 10px;
+	}
+}

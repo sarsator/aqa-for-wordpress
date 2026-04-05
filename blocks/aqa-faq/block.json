@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aqa/faq",
+	"version": "1.0.0",
+	"title": "AQA FAQ",
+	"category": "widgets",
+	"icon": "format-chat",
+	"description": "Affiche une FAQ AQA avec métadonnées structurées JSON-LD.",
+	"keywords": ["faq", "aqa", "question", "answer", "json-ld", "schema"],
+	"textdomain": "aqa-for-wordpress",
+	"attributes": {
+		"faqId": {
+			"type": "number",
+			"default": 0
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": ["wide", "full"]
+	},
+	"editorScript": "file:./edit.js",
+	"style": "file:./style.css"
+}

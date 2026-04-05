@@ -1,0 +1,347 @@
+# German translation for AQA for WordPress
+# Copyright (C) 2026 AI Labs Solutions
+msgid ""
+msgstr ""
+"Project-Id-Version: AQA for WordPress 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/sarsator/aqa-specification/issues\n"
+"POT-Creation-Date: 2026-04-01 00:00+0000\n"
+"PO-Revision-Date: 2026-04-01 00:00+0000\n"
+"Last-Translator: AI Labs Solutions <contact@ailabsaudit.com>\n"
+"Language-Team: German <contact@ailabsaudit.com>\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "FAQ AQA"
+msgstr "AQA FAQ"
+
+msgid "AQA FAQ"
+msgstr "AQA FAQ"
+
+msgid "Ajouter"
+msgstr "Hinzufügen"
+
+msgid "Ajouter une FAQ AQA"
+msgstr "AQA FAQ hinzufügen"
+
+msgid "Modifier la FAQ AQA"
+msgstr "AQA FAQ bearbeiten"
+
+msgid "Nouvelle FAQ AQA"
+msgstr "Neue AQA FAQ"
+
+msgid "Voir la FAQ AQA"
+msgstr "AQA FAQ ansehen"
+
+msgid "Rechercher des FAQ AQA"
+msgstr "AQA FAQs suchen"
+
+msgid "Aucune FAQ AQA trouvée"
+msgstr "Keine AQA FAQ gefunden"
+
+msgid "Aucune FAQ AQA dans la corbeille"
+msgstr "Keine AQA FAQ im Papierkorb"
+
+msgid "Toutes les FAQ"
+msgstr "Alle FAQs"
+
+msgid "Questions"
+msgstr "Fragen"
+
+msgid "Conformité AQA"
+msgstr "AQA-Konformität"
+
+msgid "Score"
+msgstr "Bewertung"
+
+msgid "Questions & Réponses AQA"
+msgstr "AQA Fragen & Antworten"
+
+msgid "Paramètres AQA"
+msgstr "AQA-Einstellungen"
+
+msgid "Classification sectorielle"
+msgstr "Branchenklassifikation"
+
+msgid "Sources de veille"
+msgstr "Überwachungsquellen"
+
+msgid "Auteur global AQA"
+msgstr "AQA Globaler Autor"
+
+msgid "Validation AQA"
+msgstr "AQA-Validierung"
+
+msgid "Ajouter une question"
+msgstr "Frage hinzufügen"
+
+msgid "Question"
+msgstr "Frage"
+
+msgid "Réponse"
+msgstr "Antwort"
+
+msgid "Date de création"
+msgstr "Erstellungsdatum"
+
+msgid "Date de modification"
+msgstr "Änderungsdatum"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Changement substantiel (version majeure)"
+msgstr "Wesentliche Änderung (Hauptversion)"
+
+msgid "Citations"
+msgstr "Zitate"
+
+msgid "Nom de la source"
+msgstr "Quellenname"
+
+msgid "URL"
+msgstr "URL"
+
+msgid "Date de publication"
+msgstr "Veröffentlichungsdatum"
+
+msgid "Extrait verbatim (abstract)"
+msgstr "Wörtlicher Auszug (Abstract)"
+
+msgid "Ajouter une citation"
+msgstr "Zitat hinzufügen"
+
+msgid "Historique des modifications"
+msgstr "Änderungshistorie"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "URL source"
+msgstr "Quell-URL"
+
+msgid "Note de version"
+msgstr "Versionshinweis"
+
+msgid "Ajouter une entrée"
+msgstr "Eintrag hinzufügen"
+
+msgid "Auteur de la question (niveau Full)"
+msgstr "Fragenautor (Full-Stufe)"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Nom"
+msgstr "Name"
+
+msgid "Titre / Poste"
+msgstr "Titel / Position"
+
+msgid "Affiliation"
+msgstr "Zugehörigkeit"
+
+msgid "URL profil (sameAs)"
+msgstr "Profil-URL (sameAs)"
+
+msgid "Personne"
+msgstr "Person"
+
+msgid "Organisation"
+msgstr "Organisation"
+
+msgid "Fréquence de mise à jour"
+msgstr "Aktualisierungshäufigkeit"
+
+msgid "Hebdomadaire"
+msgstr "Wöchentlich"
+
+msgid "Mensuelle"
+msgstr "Monatlich"
+
+msgid "Trimestrielle"
+msgstr "Vierteljährlich"
+
+msgid "Annuelle"
+msgstr "Jährlich"
+
+msgid "Niveau de conformité"
+msgstr "Konformitätsstufe"
+
+msgid "Calculé automatiquement à la sauvegarde"
+msgstr "Wird beim Speichern automatisch berechnet"
+
+msgid "Code NACE"
+msgstr "NACE-Code"
+
+msgid "Code NAF"
+msgstr "NAF-Code"
+
+msgid "Code SIC"
+msgstr "SIC-Code"
+
+msgid "Libellé du secteur"
+msgstr "Branchenbezeichnung"
+
+msgid "Ajouter une source de veille"
+msgstr "Überwachungsquelle hinzufügen"
+
+msgid "Officielle"
+msgstr "Offiziell"
+
+msgid "Légale"
+msgstr "Rechtlich"
+
+msgid "Professionnelle"
+msgstr "Professionell"
+
+msgid "Académique"
+msgstr "Akademisch"
+
+msgid "Média"
+msgstr "Medien"
+
+msgid "La validation sera effectuée à la sauvegarde."
+msgstr "Die Validierung erfolgt beim Speichern."
+
+msgid "Valider maintenant"
+msgstr "Jetzt validieren"
+
+msgid "Réglages AQA"
+msgstr "AQA-Einstellungen"
+
+msgid "Réglages"
+msgstr "Einstellungen"
+
+msgid "Général"
+msgstr "Allgemein"
+
+msgid "Secteur"
+msgstr "Branche"
+
+msgid "Avancé"
+msgstr "Erweitert"
+
+msgid "Organisation par défaut"
+msgstr "Standardorganisation"
+
+msgid "Auteur par défaut"
+msgstr "Standardautor"
+
+msgid "Fréquence de MAJ par défaut"
+msgstr "Standard-Aktualisierungshäufigkeit"
+
+msgid "Rendu HTML métadonnées"
+msgstr "HTML-Metadaten-Rendering"
+
+msgid "Afficher les métadonnées AQA en HTML visible sous chaque réponse"
+msgstr "AQA-Metadaten als sichtbares HTML unter jeder Antwort anzeigen"
+
+msgid "JSON-LD automatique"
+msgstr "Automatisches JSON-LD"
+
+msgid "Injecter automatiquement le JSON-LD AQA dans le <head>"
+msgstr "AQA JSON-LD automatisch in den <head> einfügen"
+
+msgid "Badge AQA"
+msgstr "AQA-Badge"
+
+msgid "Afficher le badge de conformité AQA"
+msgstr "AQA-Konformitätsbadge anzeigen"
+
+msgid "Position du badge"
+msgstr "Badge-Position"
+
+msgid "Avant la FAQ"
+msgstr "Vor der FAQ"
+
+msgid "Après la FAQ"
+msgstr "Nach der FAQ"
+
+msgid "Flottant"
+msgstr "Schwebend"
+
+msgid "Lien du badge"
+msgstr "Badge-Link"
+
+msgid "Dernière mise à jour : %s"
+msgstr "Letzte Aktualisierung: %s"
+
+msgid "Version %s"
+msgstr "Version %s"
+
+msgid "Source : %s"
+msgstr "Quelle: %s"
+
+msgid "Auteur : %s"
+msgstr "Autor: %s"
+
+msgid "Mise à jour de la réponse"
+msgstr "Antwort aktualisiert"
+
+msgid "Niveau : %s"
+msgstr "Stufe: %s"
+
+msgid "Supprimer"
+msgstr "Löschen"
+
+msgid "Import / Export"
+msgstr "Import / Export"
+
+msgid "Importer un fichier JSON-LD"
+msgstr "JSON-LD-Datei importieren"
+
+msgid "Importer"
+msgstr "Importieren"
+
+msgid "Importer depuis une URL"
+msgstr "Von URL importieren"
+
+msgid "Migration depuis FAQPage"
+msgstr "Migration von FAQPage"
+
+msgid "Convertir en AQA"
+msgstr "In AQA konvertieren"
+
+msgid "Exporter"
+msgstr "Exportieren"
+
+msgid "Exporter tous les blocs AQA (.zip)"
+msgstr "Alle AQA-Blöcke exportieren (.zip)"
+
+msgid "Permission refusée."
+msgstr "Zugriff verweigert."
+
+msgid "Aucune question définie."
+msgstr "Keine Fragen definiert."
+
+msgid "Sélectionnez une FAQ AQA."
+msgstr "Wählen Sie eine AQA FAQ."
+
+msgid "%d question"
+msgid_plural "%d questions"
+msgstr[0] "%d Frage"
+msgstr[1] "%d Fragen"
+
+msgid "Aucune FAQ AQA publiée."
+msgstr "Keine AQA FAQ veröffentlicht."
+
+msgid "Êtes-vous sûr de vouloir supprimer cet élément ?"
+msgstr "Sind Sie sicher, dass Sie dieses Element löschen möchten?"
+
+msgid "Validation en cours…"
+msgstr "Validierung läuft…"
+
+msgid "Catégories FAQ"
+msgstr "FAQ-Kategorien"
+
+msgid "Catégorie FAQ"
+msgstr "FAQ-Kategorie"
+
+msgid "Catégories"
+msgstr "Kategorien"

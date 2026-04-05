@@ -1,0 +1,184 @@
+/* AQA for WordPress — Admin Styles */
+
+/* Repeater layout */
+.aqa-repeater {
+	margin: 0;
+}
+
+.aqa-question-row {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+.aqa-question-header {
+	display: flex;
+	align-items: center;
+	padding: 10px 12px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #ccd0d4;
+	border-radius: 4px 4px 0 0;
+	cursor: pointer;
+}
+
+.aqa-drag-handle {
+	cursor: grab;
+	color: #999;
+	margin-right: 8px;
+}
+
+.aqa-question-number {
+	font-weight: 700;
+	color: #2D3748;
+	margin-right: 10px;
+	min-width: 30px;
+}
+
+.aqa-question-title-preview {
+	flex: 1;
+	color: #555;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.aqa-toggle-question,
+.aqa-remove-question {
+	margin-left: 8px;
+	color: #999 !important;
+}
+
+.aqa-remove-question:hover {
+	color: #d63638 !important;
+}
+
+.aqa-question-body {
+	padding: 16px;
+}
+
+.aqa-question-row.collapsed .aqa-question-body {
+	display: none;
+}
+
+.aqa-question-row.collapsed .aqa-toggle-question .dashicons {
+	transform: rotate(-90deg);
+}
+
+/* Field layout */
+.aqa-field-group {
+	margin-bottom: 12px;
+}
+
+.aqa-field-group label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+	color: #23282d;
+	font-size: 13px;
+}
+
+.aqa-field-row {
+	display: flex;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.aqa-field-third {
+	flex: 1;
+	min-width: 180px;
+}
+
+.aqa-field-quarter {
+	flex: 1;
+	min-width: 150px;
+}
+
+.aqa-checkbox-label {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 4px;
+	font-weight: 400 !important;
+	margin-top: 6px;
+	font-size: 12px;
+}
+
+/* Sub-repeaters (citations, changelog) */
+.aqa-sub-repeater {
+	margin: 16px 0;
+	padding: 12px;
+	background: #f9f9f9;
+	border: 1px solid #e5e5e5;
+	border-radius: 4px;
+}
+
+.aqa-sub-repeater h4 {
+	margin: 0 0 10px;
+	font-size: 13px;
+	color: #23282d;
+}
+
+.aqa-sub-row {
+	background: #fff;
+	padding: 10px;
+	border: 1px solid #e5e5e5;
+	border-radius: 3px;
+	margin-bottom: 8px;
+}
+
+.aqa-remove-sub-row {
+	color: #d63638 !important;
+	margin-top: 20px;
+}
+
+/* Side meta boxes */
+.aqa-side-field {
+	margin-bottom: 12px;
+}
+
+.aqa-side-field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+	font-size: 13px;
+}
+
+/* Validation box */
+.aqa-validation-result {
+	margin-bottom: 10px;
+}
+
+.aqa-validation-errors {
+	margin: 10px 0 0;
+	padding-left: 18px;
+}
+
+.aqa-validation-errors li {
+	color: #996800;
+	font-size: 12px;
+	margin-bottom: 4px;
+}
+
+.aqa-score-display {
+	padding: 10px;
+	background: #f6f7f7;
+	border-radius: 4px;
+}
+
+/* Badge inline for list columns */
+.aqa-badge-inline {
+	display: inline-block;
+	line-height: 1.4;
+}
+
+/* Import/Export page */
+.aqa-import-export-sections {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	gap: 20px;
+	margin-top: 20px;
+}
+
+.aqa-import-export-sections .card {
+	padding: 20px;
+}
